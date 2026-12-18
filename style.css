@@ -72,13 +72,15 @@ h2::after{content:"";display:block;width:56px;height:4px;margin-top:10px;backgro
 section{padding:72px 0}
 
 @media (max-width:640px){
-  .nav{flex-wrap:nowrap;gap:8px 14px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
-  .nav::-webkit-scrollbar{display:none}
+  .nav{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding:8px 12px}
+  .nav a[href="#watch"]{display:none}
   .brand{flex:0 0 auto;font-size:0;gap:0}
   .brand img{width:44px;height:44px}
-  .nav a.link{flex:0 0 auto;font-size:16px;padding:12px 6px;white-space:nowrap}
-  .nav .btn{flex:0 0 auto;min-height:44px;padding:0 18px}
+  .nav a.link{flex:0 0 auto;font-size:15px;padding:12px 4px;white-space:nowrap}
+  .nav .btn{flex:0 0 auto;min-height:44px;padding:0 16px}
   .cta .btn{width:100%}
   .cta .row{flex-direction:column}
   section{padding:48px 0}
 }
+
+body{overflow-x:hidden}
