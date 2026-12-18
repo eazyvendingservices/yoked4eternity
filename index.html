@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yoked 4 Eternity w/ Ed Zigler | Faith. Strength. Discipline.</title>
+<meta name="description" content="Christian inspiration with Ed Zigler: faith, strength and discipline. Watch on YouTube and TikTok, get a free guide, and send a prayer request.">
+<meta property="og:title" content="Yoked 4 Eternity w/ Ed Zigler">
+<meta property="og:description" content="Faith. Strength. Discipline.">
+<meta property="og:image" content="images/banner.jpg">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top"><img src="images/logo.jpg" alt="" width="52" height="52"><span>YOKED 4 ETERNITY</span></a>
+    <a class="link" href="#watch">Watch</a>
+    <a class="link" href="#free">Free guide</a>
+    <a class="link" href="#shop">Shop</a>
+    <a class="link" href="#request">Requests</a>
+    <a class="btn" href="#give">Give</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img src="images/banner.jpg" width="1600" height="900" alt="Yoked4Eternity. Faith. Strength. Discipline. A man kneels on a hilltop facing a cross at sunrise.">
+  </div>
+
+  <div class="cta" id="watch">
+    <div class="row">
+      <a class="btn" href="https://www.youtube.com/@Yoked4Eternity" target="_blank" rel="noopener">Watch on YouTube</a>
+      <a class="btn ghost" href="https://www.tiktok.com/@yoked4eternity5" target="_blank" rel="noopener">Follow on TikTok</a>
+    </div>
+  </div>
+
+  <!-- FREE GUIDE: emails are saved in Netlify > Forms > "ebook" -->
+  <section id="free" class="alt">
+    <div class="wrap two">
+      <div>
+        <h2>Get the free guide</h2>
+        <p>[EBOOK TITLE]: [one line about what the guide helps with].</p>
+        <p class="small">Enter your name and email and I'll send it to you. You can unsubscribe any time.</p>
+      </div>
+      <form name="ebook" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="ebook">
+        <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+        <div class="field"><label for="e-name">First name</label><input id="e-name" name="name" autocomplete="given-name" required></div>
+        <div class="field"><label for="e-email">Email</label><input id="e-email" name="email" type="email" autocomplete="email" required></div>
+        <button class="btn" type="submit">Send me the guide</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="wrap">
+      <h2>Free gifts &amp; gear</h2>
+      <p>Items are on the way. Check back soon, or follow on YouTube and TikTok to hear first.</p>
+      <div class="grid">
+        <!-- To add an item, copy a card below, change the text, and set the button link. -->
+        <div class="card">
+          <span class="tag">Coming soon</span>
+          <h3>First item</h3>
+          <p>Details will be posted here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="request" class="alt">
+    <div class="wrap two">
+      <div>
+        <h2>Send a request</h2>
+        <p>Need prayer? Want a free item, or have an idea for a video? Tell me here.</p>
+        <p class="small">I read every request. Please don't include private medical or financial details.</p>
+      </div>
+      <form name="requests" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="requests">
+        <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+        <div class="field"><label for="r-name">First name</label><input id="r-name" name="name" autocomplete="given-name" required></div>
+        <div class="field"><label for="r-email">Email (optional)</label><input id="r-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="r-type">What is this about?</label>
+          <select id="r-type" name="type"><option>Prayer request</option><option>Request a free item</option><option>Video topic idea</option></select></div>
+        <div class="field"><label for="r-msg">Your request</label><textarea id="r-msg" name="message" required></textarea></div>
+        <button class="btn" type="submit">Send request</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="give">
+    <div class="wrap">
+      <h2>Support the mission</h2>
+      <p>Giving will open here soon. Your gifts will help make videos and send free items.</p>
+      <p class="small">Gifts are not tax-deductible.</p>
+    </div>
+  </section>
+</main>
+
+<footer>Ed Zigler · Faith. Strength. Discipline.</footer>
+</body>
+</html>
