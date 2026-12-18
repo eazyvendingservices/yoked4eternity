@@ -59,3 +59,27 @@ footer{padding:28px 24px;text-align:center;font-size:14px;color:var(--muted);bor
 .lk strong{font-size:17px}.lk span{font-size:14px;color:var(--muted)}
 .lk.main{background:var(--gold);color:var(--ink)}.lk.main span{color:var(--ink)}
 .lk:hover{filter:brightness(1.1)}
+
+/* ---- polish: compact phone nav, bolder hero ---- */
+.nav{position:sticky;top:0;z-index:10;background:rgba(16,12,8,.94);backdrop-filter:blur(6px);max-width:none;padding:10px max(24px,calc((100% - 1100px)/2))}
+.hero{position:relative}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(to bottom,transparent,var(--bg))}
+.cta{margin-top:-8px;position:relative;z-index:1}
+.cta .btn{min-width:220px;font-size:18px}
+h2::after{content:"";display:block;width:56px;height:4px;margin-top:10px;background:var(--gold);border-radius:2px}
+.card{transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+section{padding:72px 0}
+
+@media (max-width:640px){
+  .nav{flex-wrap:nowrap;gap:8px 14px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .brand{flex:0 0 auto;font-size:0;gap:0}
+  .brand img{width:44px;height:44px}
+  .nav a.link{flex:0 0 auto;font-size:16px;padding:12px 6px;white-space:nowrap}
+  .nav .btn{flex:0 0 auto;min-height:44px;padding:0 18px}
+  .hero img{min-height:260px;object-fit:cover;object-position:35% center}
+  .cta .btn{width:100%}
+  .cta .row{flex-direction:column}
+  section{padding:48px 0}
+}
