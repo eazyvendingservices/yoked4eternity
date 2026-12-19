@@ -84,3 +84,5 @@ section{padding:72px 0}
 }
 
 body{overflow-x:hidden}
+
+.guide-cover{display:block;width:100%;max-width:240px;height:auto;border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.55);margin:0 0 22px}
