@@ -26,8 +26,8 @@
     <a class="brand" href="#top"><img src="images/logo.jpg" alt="" width="52" height="52"><span>YOKED 4 ETERNITY</span></a>
     <a class="link" href="#watch">Watch</a>
     <a class="link" href="#free">Free guide</a>
-    <a class="link" href="#shop">Shop</a>
-    <a class="link" href="#request">Requests</a>
+    <a class="link" href="#request">Prayer</a>
+    <a class="link" href="/about">About</a>
     <a class="btn" href="#give">Give</a>
   </nav>
 </header>
@@ -47,46 +47,52 @@
     </div>
   </div>
 
-  <!-- FREE GUIDE: emails are saved in Netlify > Forms > "ebook" -->
-  <section id="free" class="alt">
-    <div class="wrap two">
-      <div class="guide-info">
-        <img class="guide-cover" src="/images/guide-cover.jpg" alt="Cover of the free guide, Tithing in the Old Testament Law: A Complete Study Guide" width="420" height="594" loading="lazy">
-        <h2>Get the free guide</h2>
-        <p><strong>Tithing in the Old Testament Law.</strong> A readable study of the tithe, the sabbatical year, and the context of Malachi 1&ndash;3.</p>
-        <p class="small">Enter your name and email to download the 10-page PDF. You can ask to be removed from my list any time.</p>
+
+  <!-- WELCOME -->
+  <section class="welcome" id="welcome">
+    <div class="wrap center">
+      <h1>Welcome to Yoked&nbsp;4&nbsp;Eternity</h1>
+      <p class="come">Come Grow With Us.</p>
+      <p class="tagline">Growing together in faith. Grounded in God&rsquo;s Word. Living for Christ.</p>
+      <div class="mission-in">
+        <p class="eyebrow">Our mission</p>
+        <blockquote>Equipping believers with biblical truth, strengthening their faith in Christ, and encouraging them to live a life that honors God.</blockquote>
       </div>
-      <form name="ebook" method="POST" action="/guide-thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="ebook">
-        <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
-        <div class="field"><label for="e-name">First name</label><input id="e-name" name="name" autocomplete="given-name" required></div>
-        <div class="field"><label for="e-email">Email</label><input id="e-email" name="email" type="email" autocomplete="email" required></div>
-        <button class="btn" type="submit">Get the free guide</button>
-      </form>
     </div>
   </section>
 
-  <section id="shop">
+  <!-- FREE GUIDE: emails are saved in Netlify > Forms > "ebook" -->
+  <section id="free" class="alt feature">
     <div class="wrap">
-      <h2>Free gifts &amp; gear</h2>
-      <p>Items are on the way. Check back soon, or follow on YouTube and TikTok to hear first.</p>
-      <div class="grid">
-        <!-- To add an item, copy a card below, change the text, and set the button link. -->
-        <div class="card">
-          <span class="tag">Coming soon</span>
-          <h3>First item</h3>
-          <p>Details will be posted here.</p>
+      <div class="feature-box two">
+        <div class="guide-info">
+          <img class="guide-cover" src="/images/guide-cover.jpg" alt="Cover of the free guide, Tithing in the Old Testament Law: A Complete Study Guide" width="420" height="594" loading="lazy">
+        </div>
+        <div>
+          <h2>Free Bible study guide</h2>
+          <p class="guide-title"><strong>Tithing in the Old Testament Law</strong><br>A Complete Study Guide</p>
+          <p>A readable study of the tithe, the sabbatical year, and the context of Malachi 1&ndash;3.</p>
+          <form name="ebook" method="POST" action="/guide-thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="ebook">
+            <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+            <div class="field"><label for="e-name">First name</label><input id="e-name" name="name" autocomplete="given-name" required></div>
+            <div class="field"><label for="e-email">Email</label><input id="e-email" name="email" type="email" autocomplete="email" required></div>
+            <button class="btn" type="submit">Get the free guide</button>
+          </form>
+          <p class="small">Enter your name and email to download the 10-page PDF. You can ask to be removed from my list any time.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="request" class="alt">
+  <section id="request" class="prayer">
     <div class="wrap two">
       <div>
-        <h2>Send a request</h2>
-        <p>Need prayer? Want a free item, or have an idea for a video? Tell me here.</p>
-        <p class="small">I read every request. Please don't include private medical or financial details.</p>
+        <p class="eyebrow">Prayer &amp; requests</p>
+        <h2>We&rsquo;d be honored to pray for you</h2>
+        <p>You don&rsquo;t have to carry it alone. Send a prayer request, a partnership or booking inquiry, or share an idea for a video, and it will be read.</p>
+        <p class="verse">&ldquo;Casting all your care upon him; for he careth for you.&rdquo; <span>1 Peter 5:7</span></p>
+        <p class="small">I read every request. Please don&rsquo;t include private medical or financial details.</p>
       </div>
       <form name="requests" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="requests">
@@ -94,7 +100,7 @@
         <div class="field"><label for="r-name">First name</label><input id="r-name" name="name" autocomplete="given-name" required></div>
         <div class="field"><label for="r-email">Email (optional)</label><input id="r-email" name="email" type="email" autocomplete="email"></div>
         <div class="field"><label for="r-type">What is this about?</label>
-          <select id="r-type" name="type"><option>Prayer request</option><option>Request a free item</option><option>Other</option></select></div>
+          <select id="r-type" name="type"><option>Prayer request</option><option>Partnership</option><option>Booking request</option><option>Other</option></select></div>
         <div class="field"><label for="r-msg">Your request</label><textarea id="r-msg" name="message" required></textarea></div>
         <button class="btn" type="submit">Send request</button>
       </form>
@@ -113,6 +119,6 @@
   </section>
 </main>
 
-<footer>Ed Zigler · Faith. Strength. Discipline.</footer>
+<footer>&copy; 2026 Yoked 4 Eternity. All rights reserved.</footer>
 </body>
 </html>
